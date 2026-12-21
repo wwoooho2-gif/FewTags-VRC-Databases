@@ -212,7 +212,7 @@
     {
       "UserID": "usr_8bd4e7a4-8ae9-4a86-b008-fa6117dc8207",
       "Tag": [
-        "\u003Cb\u003E\u003Ccolor=#FF00CC\u003E.GLOW.Windy Wanda\u003C/color\u003E\u003C/b\u003E"
+        "\u003Cmspace=0.72em\u003E\u003Cfont=\u0022Fantasypixelfont SDF\u0022\u003EFISH!\u003C/font\u003E\u003C/mspace\u003E"
       ],
       "Active": true,
       "TextActive": true,
