@@ -64,6 +64,19 @@
       "PlateText": "",
       "PlateBigText": "",
       "Size": ""
+    },
+    {
+      "UserID": "usr_ba305d47-5178-4d25-bda8-60326dfa2680",
+      "Tag": [
+        ".RAIN.BAPS"
+      ],
+      "Active": true,
+      "TextActive": true,
+      "BigTextActive": false,
+      "Malicious": false,
+      "PlateText": "",
+      "PlateBigText": "",
+      "Size": ""
     }
   ]
 }
